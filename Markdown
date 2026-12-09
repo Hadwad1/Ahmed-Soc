@@ -1,0 +1,37 @@
+### Hi there 👋, I'm Ahmed Alrassas
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/ahmed-rassas-947963249)
+
+Cybersecurity & SOC Analyst specializing in SIEM monitoring, log analysis, threat detection, threat hunting, and incident response. Hands-on experience building virtualized SOC labs, securing network infrastructure, and documenting detection use cases.
+
+---
+
+### 🎓 Education & Research
+- **Master's by Research in Cybersecurity** – Universiti Teknikal Malaysia Melaka (Eligible for Graduation - KBA, Sep 2026)
+- **Bachelor's Degree in Computer Networks**
+- **Published Research:** *"Smartphone data privacy and security awareness among university students in Malaysia"*, *International Journal of Electrical and Computer Engineering (IJECE)*, Vol. 16, No. 2, Apr 2026, pp. 850–862
+
+---
+
+### 📜 Certifications & Learning Paths
+- **TryHackMe:** SOC Level 1 & SOC Level 2 Learning Paths
+- **Google Certificates:** Network Security, Threat Detection & Incident Response
+
+---
+
+### 🛠️ Technical Stack & Tools
+- **SIEM & Telemetry:** Splunk, Elastic Stack, Wazuh, Sysmon
+- **Network & Traffic Analysis:** MikroTik, TP-Link Deco M5, VLANs, MAC Filtering, Zeek, Snort, Wireshark, NetworkMiner, BGP, BFD, OSPF, DHCP, NAT/PAT
+- **Forensics, Threat Intel & Scripting:** Ghidra, REMnux, Osquery, Zui, YARA, MISP, OpenCTI, Python, Excel, Word
+- **Systems & Virtualization:** Windows Server (Active Directory), Windows, Kali Linux, Ubuntu Server, Oracle VirtualBox, YemenSoft
+
+---
+
+### 💼 Experience Highlights
+- **Satellite Wi-Fi Network Operations & Security:** Operated and secured a commercial satellite Wi-Fi network serving ~1,000 customers across rural areas, using MikroTik routing, VLAN segmentation, MAC filtering, and custom Python log-forwarding scripts to Splunk Cloud.
+- **SOC Lab & Detection Engineering:** Built a virtualized home lab environment simulating attacks from Kali Linux against Windows/Active Directory and analyzing telemetry in SIEM platforms.
+
+---
+
+### 📂 Featured Repository
+- **[SOC Home Lab & Detection Rules (`Ahmed-Soc`)](https://github.com/Hadwad1/Ahmed-Soc)** – Hands-on attack simulations, log analysis queries, detection rules, and incident investigation notes.
